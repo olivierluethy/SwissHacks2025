@@ -3,7 +3,7 @@
   <h1>ReInsight — AI-Powered Reinsurance Analytics</h1>
   <p><b>An LLM underwriting assistant for reinsurance submissions.</b><br/>Reads pre-processed submissions, generates an aggregated analysis and dashboard, and lets an underwriter interrogate it conversationally. Built at SwissHacks 2025.</p>
   <p>
-    <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-blue.svg"></a>
+    <a href="LICENSE"><img alt="License: GPL v3" src="https://img.shields.io/badge/License-GPLv3-blue.svg"></a>
     <img alt="Next.js" src="https://img.shields.io/badge/Next.js_15-000000?logo=nextdotjs&logoColor=white">
     <img alt="React" src="https://img.shields.io/badge/React_19-61DAFB?logo=react&logoColor=black">
     <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white">
@@ -293,8 +293,8 @@ The headline items:
 
 ## License
 
-Released under the [MIT License](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
-software, including commercially, as long as the copyright notice and license are included.
+Released under the [GNU General Public License v3.0](LICENSE) © 2026 Olivier Lüthy. You're free to use, modify and distribute this
+software, including commercially, as long as any version you distribute is also licensed under the GPLv3 and comes with its source code.
 
 ## Author
 
